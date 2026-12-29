@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Cover: a platform game with lava rising out of a tablet screen" width="100%" />
+  <img src="assets/cover.png" alt="Wireframe of a platform game level with the start and the goal marked in red" width="100%" />
 </p>
 
 # 3D-augmented-reality
